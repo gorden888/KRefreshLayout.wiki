@@ -7,5 +7,5 @@
 * **method** `onPrepare()` 当未开始刷新，用户准备下拉的时候触发
 * **method** `onRefresh()` 开始刷新的时候触发
 * **method** `onComplete(boolean isSuccess)` 刷新完成后触发,isSuccess对应用户调用refreshComplete(boolean isSuccess)
-* **method** `onScroll(int distance,float percent,boolean refreshing)` </br>
-滚动过程中触发,`distance`:总移动距离.`percent`:移动比例(1.0为刷新高度).`refresh`:是否正在刷新
+* **method** `onScroll(int distance,float percent,boolean refreshing)` 
+<br/>滚动过程中触发,`distance`:总移动距离.`percent`:移动比例(1.0为刷新高度).`refresh`:是否正在刷新
