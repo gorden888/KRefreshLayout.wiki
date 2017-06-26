@@ -1,4 +1,3 @@
-* **method** `getView()` 返回当前View,用于RefreshLayout中获取header View
 * **method** `succeedRetention()` 刷新成功后header停留时间,此时间内可做一些动画效果
 * **method** `failingRetention()` 刷新失败后header停留时间
 * **method** `refreshHeight()` 刷新高度,下拉高度达到这个值释放才会触发刷新
