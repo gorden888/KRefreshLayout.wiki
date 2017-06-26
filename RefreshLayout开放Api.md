@@ -1,9 +1,18 @@
+### 开放方法
 * `refreshComplete(boolean isSuccess)`: 通知刷新完成
 * `startRefresh()`: 自动刷新/开启刷新
+* `fun getHeader()`: 获取header
 * `setHeaderView(JRefreshHeader headerView)`: 设置headerView
-* `setDurationOffset(long duration)`: 设置动画持续时间
-* `setRefreshEnable(boolean enable)`: 设置是否启用下拉刷新功能
-* `setKeepHeaderWhenRefresh(boolean keep)`: 刷新时，头部是否停留在刷新高度，false将会回到初始位置
-* `setPinContent(boolean pinContent)`: 下拉过程中是否不移动contentView
-* `setJRefreshListener(JRefreshListener refreshListener)`: 设置刷新监听
-* `setJScrollListener(JScrollListener scrollListener)`: 设置头部下拉监听
+* `setKRefreshListener(KRefreshListener refreshListener)`: 设置刷新监听
+* `setKScrollListener(KScrollListener scrollListener)`: 设置头部下拉监听
+
+### 可配置参数
+* var defaultRefreshHeight: Int = 0                        //默认刷新个高度,header为空时使用
+* var defaultMaxOffset: Int = 0                            //默认最大下拉高度，header为空时使用
+* var durationOffset: Long = 200                           //位移动画持续时间
+* var keepHeaderWhenRefresh: Boolean = true               //刷新时Header自动移动到刷新高度,false回到初始位置
+* var pinContent: Boolean = false                         //下拉刷新过程是否让ContentView不发生位置移动
+* var refreshEnable: Boolean = true                       //是否允许下拉刷新
+* var touchSlop: Int = 0                                 //触发移动事件的最短距离
+* var flingSlop: Int = 1000                              //触发Fling事件的最低速度
+* var headerOffset: Int = 0                               //Header 自身消耗Offset,可处理一些特殊效果
